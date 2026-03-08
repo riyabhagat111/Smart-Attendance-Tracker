@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Attendance Tracker</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div id="loginPage">
+
+<h2>Teacher Login</h2>
+
+<input type="text" id="username" placeholder="Enter Username">
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="login()">Login</button>
+
+<p id="loginMsg"></p>
+
+</div>
+
+
+<div id="app" style="display:none">
+
+<h1>Smart Attendance Tracker</h1>
+
+<div class="container">
+
+<input type="text" id="studentName" placeholder="Enter Student Name">
+<button onclick="addStudent()">Add Student</button>
+
+<table>
+<thead>
+
+<tr>
+<th>Name</th>
+<th>Present</th>
+<th>Absent</th>
+<th>%</th>
+</tr>
+
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+</div>
+
+
+<div class="chartBox">
+
+<h2>Attendance Dashboard</h2>
+
+<canvas id="attendanceChart"></canvas>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

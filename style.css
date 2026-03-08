@@ -1,0 +1,103 @@
+body{
+
+font-family: Arial;
+text-align:center;
+margin:0;
+
+/* Background image */
+
+background-image:url("bg1.jpg");
+background-size:cover;
+background-position:center;
+height:100vh;
+
+}
+
+h1{
+color:rgb(20, 20, 20);
+text-shadow:2px 2px 5px rgb(182, 175, 175);
+}
+
+h2{
+color:rgb(40, 37, 37);
+}
+
+/* login */
+
+#loginPage{
+
+margin-top:150px;
+
+}
+
+input{
+
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:none;
+
+}
+
+button{
+
+padding:10px 15px;
+background:#007BFF;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#0056b3;
+
+}
+
+/* main container */
+
+.container{
+
+background:rgba(255,255,255,0.9);
+width:650px;
+margin:auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 15px rgba(0,0,0,0.5);
+
+}
+
+table{
+
+width:100%;
+margin-top:20px;
+border-collapse:collapse;
+
+}
+
+th,td{
+
+padding:10px;
+border:1px solid #ccc;
+
+}
+
+th{
+
+background:#f0f0f0;
+
+}
+
+/* chart */
+
+.chartBox{
+
+background:rgba(255,255,255,0.9);
+width:650px;
+margin:30px auto;
+padding:20px;
+border-radius:10px;
+
+}
